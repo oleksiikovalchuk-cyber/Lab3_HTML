@@ -1,0 +1,63 @@
+@font-face{
+  font-family:InterVar;
+  src:local("Inter"), local("Inter UI");
+  font-display:swap;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:linear-gradient(135deg, rgba(0,91,187,.08), rgba(255,107,0,.08)) fixed;
+  color:#1e1e1e;
+  font-family:InterVar, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height:1.6;
+  padding:24px 16px 40px;
+}
+.wrap{
+  background:rgba(255,255,255,.7);
+  backdrop-filter:saturate(120%) blur(2px);
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:14px;
+  padding:16px 18px;
+  margin:14px auto;
+  max-width:920px;
+  box-shadow:0 8px 20px rgba(0,0,0,.06);
+}
+.logo{
+  width:72px;
+  height:auto;
+  display:block;
+  margin:8px auto 4px;
+}
+h1{
+  text-align:center;
+  margin:12px 0 10px;
+  letter-spacing:.2px;
+}
+h2,h3,h4,h5,h6{margin:10px 0 6px}
+a:link{color:#005bbb;text-decoration:none;border-bottom:1px solid rgba(0,91,187,.35)}
+a:visited{color:#6a1b9a}
+a:hover{color:#ff6b00;border-color:rgba(255,107,0,.5)}
+
+hr{border:none;height:2px;background:linear-gradient(90deg, #999, #ccc);margin:10px auto;border-radius:2px}
+.hr1{height:2px;width:92%}
+.hr2{height:4px;width:78%}
+.hr3{height:6px;width:62%}
+.hr4{height:8px;width:52%}
+.hr5{height:10px;width:42%}
+.hr6{height:12px;width:32%}
+
+.emblem{max-width:220px;height:auto;display:block;margin:8px auto;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,.12)}
+
+table{border-collapse:separate;border-spacing:0;width:50%;margin:16px auto;background:rgba(255,255,255,.65);border-radius:12px;overflow:hidden}
+td{border:2px solid rgba(30,30,30,.6);padding:10px;vertical-align:top;text-align:left}
+.cell-a{background:rgba(255,230,230,.9);color:#5a0000}
+.cell-b{background:rgba(230,243,255,.9);color:#002f5a}
+.cell-c{background:rgba(234,255,234,.9);color:#0f5a00}
+.cell-d{background:rgba(255,247,230,.9);color:#5a4300}
+
+ul,ol{padding-left:22px}
+dl{margin:10px 0}
+dt{font-weight:600}
+dd{margin:0 0 6px 16px}
+
+.mail{text-align:center;margin:20px 0}
